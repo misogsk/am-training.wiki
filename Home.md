@@ -10,5 +10,5 @@ Azure overview
 
 [Service Bus](/Service-Bus.md)
 
-[Application Insights](Application-Insights.md)
+[Application Insights](Application-Insights)
 
