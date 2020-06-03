@@ -2,13 +2,13 @@
 
 Azure overview
 
-[Storage](/Storage.md)
+[Storage](/Storage)
 
-[Functions](/Azure-function.md)
+[Functions](/Azure-function)
 
 [WebApp](/Web-App.md)
 
-[Service Bus](/Service-Bus.md)
+[Service Bus](/Service-Bus)
 
-[Application Insights](/Application-Insights.md)
+[Application Insights](/Application-Insights)
 
