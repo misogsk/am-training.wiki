@@ -7,3 +7,4 @@
 ![image.png](.attachments/image-50d48103-4055-4a38-93c9-34be63f937c5.png)
 
 1. Create .Net Core Web API solution and run it on your local environemnt
+1. Install Microsoft Azure Storage Explorer
