@@ -8,5 +8,5 @@ Go to portal.azure.com
 1. Table
    - Partition key
    - Row key
-1. [Coding](Storage/work)
+1. [Coding](storage-coding)
    

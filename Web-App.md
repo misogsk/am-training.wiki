@@ -17,4 +17,4 @@
 
 1. Click **Review and create**
 1. Confirm, click **Create**
-1. [Coding](webapp/work)
+1. [Coding](webapp-coding)
