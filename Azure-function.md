@@ -8,7 +8,7 @@
    -Timer
 1. Dependency Injection in functions
 1. Configuration
-1. [Coding](/Azure-function/work.md)
+1. [Coding](Azure-function/work)
 
 
 
