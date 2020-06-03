@@ -17,4 +17,4 @@
 
 1. Click **Review and create**
 1. Confirm, click **Create**
-1. [Coding](/devops-training.wiki/webapp/work.md)
+1. [Coding](/webapp/work.md)

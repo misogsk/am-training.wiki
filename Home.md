@@ -2,14 +2,13 @@
 
 Azure overview
 
-[Storage](/devops-training.wiki/Storage.md)
+[Storage](/Storage.md)
 
-[Functions](/devops-training.wiki/Azure-function.md)
+[Functions](/Azure-function.md)
 
-[WebApp](/devops-training.wiki/Web-App.md)
+[WebApp](/Web-App.md)
 
-[Service Bus](/devops-training.wiki/Service-Bus.md)
+[Service Bus](/Service-Bus.md)
 
-[Application Insights](/devops-training.wiki/Application-Insights.md)
-
+[Application Insights](/Application-Insights.md)
 
