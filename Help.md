@@ -1,5 +1,5 @@
 1. Activate Azure benefit from my.visualstudio.com portal
-![image.png](image-0a7281b1-ff34-4b27-b3ce-964bc7aa4302.png)
+![image.png](.attachments/image-0a7281b1-ff34-4b27-b3ce-964bc7aa4302.png)
 
 1. Install .net Core 3.0/3.1
 
