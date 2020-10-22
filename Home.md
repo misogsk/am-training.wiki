@@ -10,5 +10,10 @@ Azure overview
 
 [Service Bus](Service-Bus)
 
+[Event Grid](EventGrid)
+
+[Azure security](AzureSecurity)
+
 [Application Insights](Application-Insights)
+
 
