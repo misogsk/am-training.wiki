@@ -10,6 +10,5 @@ Go to portal.azure.com
 1. Table
    - Partition key
    - Row key
-1. [Create Storage](createstorage)
 1. [Coding](storage-coding)
    
